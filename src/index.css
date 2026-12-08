@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import "./styles/universe.css";
+@import "./styles/story.css";
+@import "./styles/forever-garden.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: oklch(0.16 0.07 300);
+  color: oklch(0.96 0.03 340);
+  overflow-x: hidden;
+}

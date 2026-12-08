@@ -1,0 +1,600 @@
+/* Our Forever — Garden Petals & Quiet Temple Styles */
+.forever-garden-root {
+  --scene-ink: oklch(0.27 0.055 15);
+  --scene-shadow: oklch(0.25 0.08 15 / 0.22);
+  --scene-paper: oklch(0.92 0.065 15);
+  --scene-book: oklch(0.36 0.1 15);
+  --scene-gold: oklch(0.83 0.085 75);
+  --scene-rose: oklch(0.68 0.19 5);
+  --wish-paper: oklch(0.9 0.08 70);
+  --fg-bg: oklch(0.31 0.07 10);
+  --fg-card: var(--scene-paper);
+  --fg-card-fg: var(--scene-ink);
+  --fg-primary: var(--scene-rose);
+  --fg-primary-fg: oklch(0.99 0.01 15);
+  --fg-secondary: oklch(0.88 0.08 15);
+  --fg-muted-fg: oklch(0.4 0.045 15);
+  --fg-leather: var(--scene-book);
+  --fg-leather-deep: oklch(0.26 0.08 15);
+  --fg-gold: var(--scene-gold);
+  --fg-glow-rose: 0 4px 18px oklch(0.68 0.19 5 / 0.35);
+
+  font-family: "Cormorant Garamond", Georgia, serif;
+  color: var(--scene-paper);
+  background: var(--fg-bg);
+}
+
+.forever-garden-root .font-hand {
+  font-family: "Caveat", cursive;
+}
+
+.forever-garden-root .font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.forever-garden-root .natural-scene,
+.forever-garden-root .natural-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.forever-garden-root .natural-photo {
+  object-fit: cover;
+  object-position: center;
+}
+
+.forever-garden-root .natural-shade {
+  display: none;
+}
+
+.forever-garden-root .pink-garden .natural-heading {
+  position: absolute;
+  left: 25px;
+  top: 20px;
+  color: var(--scene-ink);
+  background: var(--scene-paper);
+  border-radius: 24px;
+  padding: 8px 22px;
+  box-shadow: 0 3px 12px var(--scene-shadow);
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.forever-garden-root .natural-heading p {
+  display: none;
+}
+
+.forever-garden-root .natural-heading h2 {
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: 0;
+}
+
+.forever-garden-root .quiet-temple .natural-heading {
+  position: absolute;
+  left: 5%;
+  top: 5%;
+  color: var(--scene-ink);
+  z-index: 15;
+}
+
+.forever-garden-root .quiet-temple .natural-heading h2 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.forever-garden-root .natural-diary {
+  display: none;
+}
+
+.forever-garden-root .garden-label {
+  box-shadow: 0 4px 14px var(--scene-shadow);
+  background: var(--scene-paper);
+  color: var(--scene-ink);
+  border: 1px solid var(--scene-gold);
+  border-radius: 999px;
+  letter-spacing: 0;
+  transform: none;
+  font-size: 24px;
+  font-weight: 600;
+  padding: 12px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.forever-garden-root .garden-label span {
+  font-size: 30px;
+  display: inline-block;
+  transition:
+    translate 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    rotate 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.forever-garden-root .garden-label-gold {
+  left: 20%;
+  top: 76%;
+}
+
+.forever-garden-root .garden-label-temple {
+  left: 25px;
+  top: auto;
+  bottom: 20px;
+  font-size: 15px;
+  padding: 8px 16px;
+}
+
+.forever-garden-root .garden-label-temple span {
+  font-size: 20px;
+}
+
+.forever-garden-root .garden-label-diary {
+  left: auto;
+  right: 5%;
+  top: 78%;
+}
+
+.forever-garden-root .garden-label-return {
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  font-size: 18px;
+  padding: 10px 24px;
+}
+
+.forever-garden-root .scene-calendar {
+  right: 17%;
+  top: 8%;
+}
+
+.forever-garden-root .scene-calendar section {
+  width: 340px;
+  max-width: calc(100vw - 24px);
+  border: 1px solid var(--scene-gold);
+  box-shadow: 0 5px 15px var(--scene-shadow);
+  background: var(--scene-paper);
+  color: var(--scene-ink);
+  padding: 14px;
+  border-radius: 20px;
+}
+
+.forever-garden-root .scene-calendar section button[aria-label="Choose month and year"] {
+  font-size: 23px;
+}
+
+.forever-garden-root .scene-sound {
+  left: auto;
+  right: 24px;
+  top: 22px;
+  bottom: auto;
+}
+
+.forever-garden-root .garden-pill-btn {
+  display: flex;
+  height: 44px;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  padding: 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  background: var(--scene-paper);
+  color: var(--scene-ink);
+  box-shadow: 0 3px 12px var(--scene-shadow);
+  border: 1px solid var(--scene-gold);
+  cursor: pointer;
+}
+
+.forever-garden-root .garden-back-universe {
+  position: absolute;
+  left: 25px;
+  top: 74px;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  background: oklch(0.92 0.065 15 / 0.92);
+  color: var(--scene-ink);
+  border: 1px solid var(--scene-gold);
+  box-shadow: 0 3px 12px var(--scene-shadow);
+  cursor: pointer;
+  transition:
+    translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.35s ease;
+}
+
+.forever-garden-root .garden-back-universe:hover {
+  translate: 0 -2px;
+  box-shadow: 0 10px 22px var(--scene-shadow);
+}
+
+.forever-garden-root .natural-wishes {
+  position: absolute;
+  left: 13%;
+  top: 34%;
+  display: flex;
+  gap: 24px;
+  max-width: 34%;
+  align-items: flex-start;
+  z-index: 12;
+}
+
+.forever-garden-root .natural-wish {
+  position: relative;
+  width: 134px;
+  height: 155px;
+  flex-shrink: 0;
+  padding: 15px 10px;
+  background: var(--wish-paper);
+  color: var(--scene-ink);
+  border: 0;
+  border-radius: 2px;
+  box-shadow: 0 3px 8px var(--scene-shadow);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  font-family: "Caveat", cursive;
+  transform-origin: 50% -58px;
+  transition:
+    rotate 0.9s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.5s ease;
+}
+
+.forever-garden-root .natural-wish::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 100%;
+  height: 58px;
+  width: 2px;
+  background: var(--scene-gold);
+}
+
+.forever-garden-root .natural-wish:nth-child(even) {
+  margin-top: -50px;
+  width: 150px;
+  height: 175px;
+}
+
+.forever-garden-root .natural-wish:nth-child(n + 3) {
+  display: none;
+}
+
+.forever-garden-root .natural-wish:hover {
+  animation: ofg-swing 2.4s ease-in-out infinite;
+  box-shadow: 0 10px 18px var(--scene-shadow);
+}
+
+.forever-garden-root .wish-body {
+  font-size: 22px;
+  line-height: 1.1;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.forever-garden-root .wish-author {
+  font-size: 18px;
+}
+
+/* Falling petals & gentle hover movement FX */
+.forever-garden-root .ofg-fx {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.forever-garden-root .quiet-temple .ofg-fx {
+  display: none;
+}
+
+.forever-garden-root .ofg-fx > * {
+  position: absolute;
+  inset: 0;
+}
+
+.forever-garden-root .ofg-clone {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.forever-garden-root .ofg-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.forever-garden-root .ofg-glow {
+  inset: auto;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+  opacity: 0;
+  will-change: opacity, transform;
+  background: radial-gradient(
+    circle,
+    rgba(255, 226, 160, 0.95) 0%,
+    rgba(255, 186, 96, 0.55) 28%,
+    rgba(255, 150, 80, 0.18) 55%,
+    rgba(255, 150, 80, 0) 72%
+  );
+}
+
+.forever-garden-root .ofg-zone {
+  inset: auto;
+  pointer-events: auto;
+  background: transparent;
+}
+
+.forever-garden-root .garden-label,
+.forever-garden-root .natural-heading,
+.forever-garden-root .scene-sound button,
+.forever-garden-root .scene-calendar section,
+.forever-garden-root .scene-calendar > button {
+  transition:
+    translate 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.45s ease,
+    scale 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.forever-garden-root .garden-label:hover,
+.forever-garden-root .scene-sound button:hover,
+.forever-garden-root .scene-calendar > button:hover {
+  translate: 0 -4px;
+  box-shadow: 0 12px 26px var(--scene-shadow);
+}
+
+.forever-garden-root .garden-label:active,
+.forever-garden-root .scene-sound button:active {
+  translate: 0 -1px;
+}
+
+.forever-garden-root .garden-label:hover span:last-child {
+  translate: 5px 0;
+}
+
+.forever-garden-root .garden-label:hover span:first-child:not(:last-child) {
+  rotate: -12deg;
+  translate: 0 -1px;
+}
+
+.forever-garden-root .pink-garden .natural-heading:hover {
+  translate: 0 -3px;
+  box-shadow: 0 10px 22px var(--scene-shadow);
+}
+
+.forever-garden-root .scene-calendar section:hover {
+  translate: 0 -3px;
+  box-shadow: 0 14px 30px var(--scene-shadow);
+}
+
+.forever-garden-root .scene-calendar section button {
+  transition:
+    scale 0.25s ease,
+    background-color 0.2s ease;
+}
+
+.forever-garden-root .scene-calendar section button:hover {
+  scale: 1.12;
+}
+
+/* Diary book styling */
+.forever-garden-root .book-paper,
+.forever-garden-root .book-paper-left {
+  background: var(--scene-paper);
+  color: var(--scene-ink);
+}
+
+.forever-garden-root .book-paper-left {
+  border-bottom: 1px solid oklch(0.83 0.085 75 / 0.55);
+}
+
+@media (min-width: 768px) {
+  .forever-garden-root .book-paper-left {
+    border-bottom: 0;
+    border-right: 1px solid oklch(0.83 0.085 75 / 0.65);
+    box-shadow: inset -14px 0 24px -14px oklch(0.27 0.055 15 / 0.2);
+  }
+  .forever-garden-root .book-paper {
+    box-shadow: inset 14px 0 24px -14px oklch(0.27 0.055 15 / 0.2);
+  }
+}
+
+.forever-garden-root .lined {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 31px,
+    oklch(0.68 0.08 15 / 0.22) 31px,
+    oklch(0.68 0.08 15 / 0.22) 32px
+  );
+  line-height: 32px;
+}
+
+.forever-garden-root .garden-dialog {
+  background: var(--scene-paper);
+  color: var(--scene-ink);
+  border: 2px solid var(--scene-gold);
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(30, 8, 22, 0.65);
+}
+
+.forever-garden-root .garden-primary-btn {
+  background: var(--scene-rose);
+  color: var(--fg-primary-fg);
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.forever-garden-root .garden-primary-btn:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.forever-garden-root .garden-primary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.forever-garden-root .garden-toast {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 60;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--scene-paper);
+  color: var(--scene-ink);
+  border: 1.5px solid var(--scene-gold);
+  box-shadow: 0 8px 28px rgba(35, 10, 22, 0.35);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+@keyframes ofg-swing {
+  0%,
+  100% {
+    rotate: 0deg;
+  }
+  25% {
+    rotate: 3.2deg;
+  }
+  75% {
+    rotate: -3.2deg;
+  }
+}
+
+@media (min-aspect-ratio: 19 / 10) {
+  .forever-garden-root .natural-photo {
+    object-position: center 65%;
+  }
+  .forever-garden-root .garden-label-gold {
+    top: 80%;
+  }
+  .forever-garden-root .garden-label-diary {
+    top: 80%;
+  }
+  .forever-garden-root .scene-calendar {
+    right: 14%;
+    top: 9%;
+  }
+  .forever-garden-root .scene-calendar section {
+    width: 300px;
+  }
+}
+
+@media (max-width: 759px) {
+  .forever-garden-root .natural-photo {
+    object-position: 40% center;
+  }
+  .forever-garden-root .pink-garden .natural-heading {
+    left: 14px;
+    top: 16px;
+    padding: 7px 14px;
+  }
+  .forever-garden-root .natural-heading h2 {
+    font-size: 20px;
+  }
+  .forever-garden-root .garden-back-universe {
+    left: 14px;
+    top: 64px;
+    font-size: 13px;
+    padding: 5px 12px;
+  }
+  .forever-garden-root .scene-sound {
+    right: 14px;
+    top: 16px;
+  }
+  .forever-garden-root .garden-pill-btn {
+    padding: 0 10px;
+    height: 38px;
+    font-size: 14px;
+    gap: 4px;
+  }
+  .forever-garden-root .scene-calendar {
+    right: 12px;
+    top: 108px;
+  }
+  .forever-garden-root .scene-calendar section {
+    width: 280px;
+  }
+  .forever-garden-root .scene-calendar section button[aria-label="Choose month and year"] {
+    font-size: 20px;
+  }
+  .forever-garden-root .garden-label {
+    font-size: 18px;
+    padding: 10px 18px;
+    gap: 8px;
+    max-width: calc(100vw - 28px);
+  }
+  .forever-garden-root .garden-label span {
+    font-size: 23px;
+  }
+  .forever-garden-root .garden-label-gold {
+    left: 14px;
+    top: auto;
+    bottom: 130px;
+  }
+  .forever-garden-root .garden-label-temple {
+    left: 14px;
+    top: auto;
+    bottom: 18px;
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+  .forever-garden-root .garden-label-diary {
+    left: auto;
+    right: 14px;
+    top: auto;
+    bottom: 72px;
+  }
+  .forever-garden-root .natural-wishes {
+    left: 12%;
+    top: 39%;
+    max-width: 72%;
+    gap: 18px;
+  }
+  .forever-garden-root .natural-wish {
+    width: 110px;
+    height: 130px;
+  }
+  .forever-garden-root .natural-wish:nth-child(even) {
+    width: 125px;
+    height: 145px;
+    margin-top: 30px;
+  }
+  .forever-garden-root .wish-body {
+    font-size: 19px;
+  }
+  .forever-garden-root .wish-author {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forever-garden-root .ofg-fx {
+    display: none;
+  }
+}
